@@ -14,8 +14,7 @@ spec:
     spec:
       containers:
         - name: task-flow
-          image: YOUR_DOCKERHUB_USERNAME/task-flow:v1
-          ports:
+          image: docker.io/tomerkrivzki19/task-flow:v1          ports:
             - containerPort: 3000
           readinessProbe:
             httpGet:
